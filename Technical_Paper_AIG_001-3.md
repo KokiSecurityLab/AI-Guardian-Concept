@@ -3,7 +3,9 @@
 ## Neural Networks and Deep Learning — How Layers of Simple Math Learn to Recognize Faces, Voices, and Fraud
 
 ### Summary Digest
-Deep learning is the branch of machine learning behind most modern AI, including voice assistants, image recognition, and large language models. It uses neural networks, which are layers of simple mathematical units loosely inspired by brain cells. Each connection between units has a number called a weight, and training adjusts millions or billions of these weights until the network produces useful answers. Different network designs suit different data: convolutional networks work well with images, and transformer networks, the design behind today's language models, work well with text and audio. Deep learning powers both sides of the fraud fight. Criminals use deep learning models to create the voice clones and deepfake videos that the FBI identified as main drivers of AI-enabled scams, which caused about $893 million in reported U.S. losses in 2025. Defenders use deep learning to detect synthetic media, analyze calls and messages, and find patterns across millions of transactions.
+Deep learning is the branch of machine learning behind most modern AI, including voice assistants, image recognition, and large language models. It uses neural networks, which are layers of simple mathematical units loosely inspired by brain cells. Each connection between units has a number called a weight, and training adjusts millions or billions of these weights until the network produces useful answers. Different network designs suit different data: convolutional networks work well with images, and transformer networks, the design behind today's language models, work well with text and audio.
+
+Deep learning powers both sides of the fraud fight. Criminals use deep learning models to create the voice clones and deepfake videos that the FBI identified as main drivers of AI-enabled scams, which caused about $893 million in reported U.S. losses in 2025. Defenders use deep learning to detect synthetic media, analyze calls and messages, and find patterns across millions of transactions.
 
 This paper, prepared while studying for ISC2's new AI security certification, applies CISSP Domains 2 and 3 and AI security Domain 1 (topic 1.1, deep learning and neural network types) to neural networks. It explains how neural networks work, why their weights are valuable, and why people must remain responsible for what deep learning systems decide.
 
@@ -47,7 +49,9 @@ Understanding inputs, hidden layers, outputs, and weights, matching network type
 ## ニューラルネットワークと深層学習 — 簡単な計算の層が、顔、声、詐欺を見分けることを学ぶしくみ
 
 ### サマリー・ダイジェスト
-深層学習（ディープラーニング）は、声のアシスタント、画像の認識、大規模な言語モデルを含む、今のほとんどのAIを支える機械学習の分野です。それはニューラルネットワークを使います。ニューラルネットワークとは、脳の細胞をゆるやかに手本にした、簡単な計算の単位が層になったものです。単位どうしのそれぞれのつながりには「重み」と呼ばれる数字があり、学習は、ネットワークが役に立つ答えを出すまで、何百万、何十億というこの重みを調整します。違うネットワークの設計は違うデータに合っています。畳み込みのネットワークは画像に向いており、今の言語モデルを支える設計であるトランスフォーマーのネットワークは、文章と音声に向いています。深層学習は、詐欺との戦いの両側を動かしています。犯罪者は深層学習のモデルを使って、FBIがAIを使った詐欺の主な原因と見なした声のまねとディープフェイクの動画を作っており、それは2025年にアメリカで約8億9300万ドルの報告された被害を生みました。守り手は深層学習を使って、合成のメディアを見つけ、通話とメッセージを分析し、何百万もの取引にわたる型を見つけます。
+深層学習（ディープラーニング）は、声のアシスタント、画像の認識、大規模な言語モデルを含む、今のほとんどのAIを支える機械学習の分野です。それはニューラルネットワークを使います。ニューラルネットワークとは、脳の細胞をゆるやかに手本にした、簡単な計算の単位が層になったものです。単位どうしのそれぞれのつながりには「重み」と呼ばれる数字があり、学習は、ネットワークが役に立つ答えを出すまで、何百万、何十億というこの重みを調整します。違うネットワークの設計は違うデータに合っています。畳み込みのネットワークは画像に向いており、今の言語モデルを支える設計であるトランスフォーマーのネットワークは、文章と音声に向いています。
+
+深層学習は、詐欺との戦いの両側を動かしています。犯罪者は深層学習のモデルを使って、FBIがAIを使った詐欺の主な原因と見なした声のまねとディープフェイクの動画を作っており、それは2025年にアメリカで約8億9300万ドルの報告された被害を生みました。守り手は深層学習を使って、合成のメディアを見つけ、通話とメッセージを分析し、何百万もの取引にわたる型を見つけます。
 
 本論文は、ISC2の新しいAIセキュリティ認定に向けて勉強しながらまとめたもので、CISSPのドメイン2と3、そしてAIセキュリティのドメイン1（項目1.1、深層学習とニューラルネットワークの種類）を、ニューラルネットワークに適用します。ニューラルネットワークがどう働くか、その重みがなぜ価値があるかを説明し、深層学習のシステムが決めることに人が責任を持ち続けなければならない理由を示します。
 

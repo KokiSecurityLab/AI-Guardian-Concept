@@ -3,7 +3,11 @@
 ## The Hardware Behind AI — Processors, Accelerators, and Devices That Run AI and Why They Need Protection
 
 ### Summary Digest
-AI runs on physical hardware, and that hardware shapes both what AI can do and how it can be attacked. Training large models requires thousands of specialized processors working together in data centers, while running a trained model, called inference, can happen in the cloud, in a company's own servers, or directly on a phone or laptop. General-purpose central processing units handle many tasks, graphics processing units perform the massive parallel math that neural networks need, and other AI accelerators are designed specifically for machine learning. On-device AI matters for fraud defense: phones and computers can now analyze suspicious calls, messages, and links locally, without sending private data to the cloud. In Japan, where the National Police Agency reported that police impersonation scams caused about 100.5 billion yen in losses in 2025, and in the United States, where adults aged 60 and older reported $7.7 billion in internet crime losses, protective AI running on everyday devices can reach people at the moment a scam begins. Hardware also brings risks: stolen chips, compromised firmware, and shared computing environments can expose models and data.
+AI runs on physical hardware, and that hardware shapes both what AI can do and how it can be attacked. Training large models requires thousands of specialized processors working together in data centers, while running a trained model, called inference, can happen in the cloud, in a company's own servers, or directly on a phone or laptop. General-purpose central processing units handle many tasks, graphics processing units perform the massive parallel math that neural networks need, and other AI accelerators are designed specifically for machine learning.
+
+On-device AI matters for fraud defense: phones and computers can now analyze suspicious calls, messages, and links locally, without sending private data to the cloud. In Japan, where the National Police Agency reported that police impersonation scams caused about 100.5 billion yen in losses in 2025, and in the United States, where adults aged 60 and older reported $7.7 billion in internet crime losses, protective AI running on everyday devices can reach people at the moment a scam begins.
+
+Hardware also brings risks: stolen chips, compromised firmware, and shared computing environments can expose models and data.
 
 This paper, prepared while studying for ISC2's new AI security certification, applies CISSP Domains 3 and 7 and AI security Domain 1 (topic 1.1, AI hardware) to the hardware behind AI. It explains the main types of AI hardware, where AI runs, and why people must protect the physical foundation of AI.
 
@@ -47,7 +51,11 @@ Understanding the roles of different processors, choosing where AI runs with sec
 ## AIを動かすハードウェア — AIを動かす処理装置、加速装置、機器と、それらに守りが要る理由
 
 ### サマリー・ダイジェスト
-AIは物理的なハードウェアの上で動き、そのハードウェアは、AIに何ができるかと、それがどう攻撃されうるかの両方を形づくります。大きなモデルを学習させるには、データセンターで一緒に働く何千もの専用の処理装置が要りますが、学習したモデルを動かすこと、つまり推論は、クラウドでも、会社自身のサーバーでも、電話やノートパソコンの上でも行えます。汎用の中央処理装置（CPU）は多くの仕事をこなし、画像処理装置（GPU）はニューラルネットワークが必要とする大量の同時の計算を行い、ほかのAIの加速装置は機械学習のためだけに設計されています。機器の上で動くAIは、詐欺の守りにとって大切です。電話とコンピュータは今、個人のデータをクラウドに送らずに、疑わしい電話、メッセージ、リンクをその場で分析できます。警察庁が、ニセ警察詐欺によって2025年に約1005億円の被害が出たと報告した日本でも、60歳以上の大人が77億ドルのインターネット犯罪の被害を報告したアメリカでも、毎日の機器の上で動く守るAIは、詐欺が始まったその瞬間に人に届くことができます。ハードウェアはリスクももたらします。盗まれた半導体、侵害されたファームウェア、共有の計算の環境は、モデルとデータをさらすことがあります。
+AIは物理的なハードウェアの上で動き、そのハードウェアは、AIに何ができるかと、それがどう攻撃されうるかの両方を形づくります。大きなモデルを学習させるには、データセンターで一緒に働く何千もの専用の処理装置が要りますが、学習したモデルを動かすこと、つまり推論は、クラウドでも、会社自身のサーバーでも、電話やノートパソコンの上でも行えます。汎用の中央処理装置（CPU）は多くの仕事をこなし、画像処理装置（GPU）はニューラルネットワークが必要とする大量の同時の計算を行い、ほかのAIの加速装置は機械学習のためだけに設計されています。
+
+機器の上で動くAIは、詐欺の守りにとって大切です。電話とコンピュータは今、個人のデータをクラウドに送らずに、疑わしい電話、メッセージ、リンクをその場で分析できます。警察庁が、ニセ警察詐欺によって2025年に約1005億円の被害が出たと報告した日本でも、60歳以上の大人が77億ドルのインターネット犯罪の被害を報告したアメリカでも、毎日の機器の上で動く守るAIは、詐欺が始まったその瞬間に人に届くことができます。
+
+ハードウェアはリスクももたらします。盗まれた半導体、侵害されたファームウェア、共有の計算の環境は、モデルとデータをさらすことがあります。
 
 本論文は、ISC2の新しいAIセキュリティ認定に向けて勉強しながらまとめたもので、CISSPのドメイン3と7、そしてAIセキュリティのドメイン1（項目1.1、AIのハードウェア）を、AIを動かすハードウェアに適用します。AIのハードウェアの主な種類、AIがどこで動くかを説明し、人がAIの物理的な土台を守らなければならない理由を示します。
 

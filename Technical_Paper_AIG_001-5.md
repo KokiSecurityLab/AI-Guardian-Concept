@@ -3,7 +3,11 @@
 ## AI on the Side of Defenders — How Guardian AI Helps Stop Fraud and Cyberattacks While People Stay in Charge
 
 ### Summary Digest
-AI is not only a weapon for criminals; it is becoming one of the most important tools defenders have. Payment industry research published in 2026 found that 85% of organizations report returns from using AI for fraud case triage, investigation, and transaction pattern recognition, 83% say AI has reduced false positives, and 90% of payment leaders expect higher losses in the next three years if they do not increase their use of AI in fraud prevention. The need is urgent. In the United States, the FBI received over one million internet crime complaints in 2025, about 3,000 per day, and investment fraud alone caused $8.648 billion in reported losses. In Japan, special fraud and social media investment and romance fraud together reached record levels in 2025, with fraud combining phone calls, messaging apps, video calls, and fake websites becoming common. No human team can review this volume alone, but AI also brings new demands: ISC2 research in July 2026 found that 63% of security professionals spend more time reviewing and validating AI outputs.
+AI is not only a weapon for criminals; it is becoming one of the most important tools defenders have. Payment industry research published in 2026 found that 85% of organizations report returns from using AI for fraud case triage, investigation, and transaction pattern recognition, 83% say AI has reduced false positives, and 90% of payment leaders expect higher losses in the next three years if they do not increase their use of AI in fraud prevention.
+
+The need is urgent. In the United States, the FBI received over one million internet crime complaints in 2025, about 3,000 per day, and investment fraud alone caused $8.648 billion in reported losses. In Japan, special fraud and social media investment and romance fraud together reached record levels in 2025, with fraud combining phone calls, messaging apps, video calls, and fake websites becoming common.
+
+No human team can review this volume alone, but AI also brings new demands: ISC2 research in July 2026 found that 63% of security professionals spend more time reviewing and validating AI outputs.
 
 This paper, prepared while studying for ISC2's new AI security certification, applies CISSP Domains 7 and 1 and AI security Domain 1 (topic 1.7, AI solutions and use cases, including AI in security operations) to guardian AI. It describes how AI helps defenders, where it falls short, and why people must stay in charge.
 
@@ -47,7 +51,11 @@ Using AI for real-time payment protection, scam filtering, and security operatio
 ## 守る側のAI — 人が責任者であり続けながら、守るAIが詐欺とサイバー攻撃を止めるのを助けるしくみ
 
 ### サマリー・ダイジェスト
-AIは犯罪者のための武器であるだけでなく、守り手が持つもっとも大切な道具のひとつになりつつあります。2026年に公表された決済業界の研究は、組織の85%が、詐欺の事例の仕分け、調査、取引の型の見分けにAIを使うことで成果を得ていると報告し、83%がAIによって誤った警報が減ったと言い、決済のリーダーの90%が、詐欺の防止でAIの使用を増やさなければ、これからの3年でより大きな損失が出ると予想していることを示しました。必要は差し迫っています。アメリカでは、FBIが2025年に100万件を超える、1日に約3,000件のインターネット犯罪の苦情を受け、投資詐欺だけで86億4800万ドルの報告された被害が出ました。日本では、特殊詐欺とSNS型投資・ロマンス詐欺が合わせて2025年に過去最悪の水準に達し、電話、メッセージのアプリ、ビデオ通話、偽のサイトを組み合わせる詐欺がよく見られるようになりました。どんな人のチームもこの量をひとりで確かめることはできませんが、AIは新しい求めももたらします。2026年7月のISC2の研究は、セキュリティの専門家の63%が、AIの出力の確認と検証により多くの時間を使っていることを示しました。
+AIは犯罪者のための武器であるだけでなく、守り手が持つもっとも大切な道具のひとつになりつつあります。2026年に公表された決済業界の研究は、組織の85%が、詐欺の事例の仕分け、調査、取引の型の見分けにAIを使うことで成果を得ていると報告し、83%がAIによって誤った警報が減ったと言い、決済のリーダーの90%が、詐欺の防止でAIの使用を増やさなければ、これからの3年でより大きな損失が出ると予想していることを示しました。
+
+必要は差し迫っています。アメリカでは、FBIが2025年に100万件を超える、1日に約3,000件のインターネット犯罪の苦情を受け、投資詐欺だけで86億4800万ドルの報告された被害が出ました。日本では、特殊詐欺とSNS型投資・ロマンス詐欺が合わせて2025年に過去最悪の水準に達し、電話、メッセージのアプリ、ビデオ通話、偽のサイトを組み合わせる詐欺がよく見られるようになりました。
+
+どんな人のチームもこの量をひとりで確かめることはできませんが、AIは新しい求めももたらします。2026年7月のISC2の研究は、セキュリティの専門家の63%が、AIの出力の確認と検証により多くの時間を使っていることを示しました。
 
 本論文は、ISC2の新しいAIセキュリティ認定に向けて勉強しながらまとめたもので、CISSPのドメイン7と1、そしてAIセキュリティのドメイン1（項目1.7、セキュリティの運用でのAIを含む、AIの仕組みと使い道）を、守るAIに適用します。AIが守り手をどう助けるか、どこで足りないかを説明し、人が責任者であり続けなければならない理由を示します。
 

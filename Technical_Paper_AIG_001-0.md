@@ -3,7 +3,9 @@
 ## AI Basics for Security Defenders — Why Every Defender Must Understand the Technology That Both Protects and Deceives
 
 ### Summary Digest
-Artificial intelligence now sits on both sides of the fight against fraud and cyberattacks. The FBI's 2025 Internet Crime Report recorded 1,008,597 complaints and $20.877 billion in reported losses, a 26% increase from 2024, and for the first time included a section on artificial intelligence, counting 22,364 AI-related complaints with about $893 million in losses. In Japan, the National Police Agency reported 27,832 cases of special fraud in 2025 with losses of about 142.3 billion yen, roughly double the previous year and the worst on record, while police impersonation scams alone accounted for about 100.5 billion yen. At the same time, payment industry research in 2026 found that 85% of organizations report returns from using AI for fraud triage, investigation, and transaction pattern recognition, and 83% say AI has reduced false positives. The same technology that criminals use to clone voices and write convincing messages is helping banks and security teams stop fraud in real time.
+Artificial intelligence now sits on both sides of the fight against fraud and cyberattacks. The FBI's 2025 Internet Crime Report recorded 1,008,597 complaints and $20.877 billion in reported losses, a 26% increase from 2024, and for the first time included a section on artificial intelligence, counting 22,364 AI-related complaints with about $893 million in losses. In Japan, the National Police Agency reported 27,832 cases of special fraud in 2025 with losses of about 142.3 billion yen, roughly double the previous year and the worst on record, while police impersonation scams alone accounted for about 100.5 billion yen.
+
+At the same time, payment industry research in 2026 found that 85% of organizations report returns from using AI for fraud triage, investigation, and transaction pattern recognition, and 83% say AI has reduced false positives. The same technology that criminals use to clone voices and write convincing messages is helping banks and security teams stop fraud in real time.
 
 This paper, prepared while studying for ISC2's new AI security certification, applies CISSP Domains 1 and 7 and AI security Domain 1 (AI Concepts and Security Fundamentals) to the basics every defender needs. It explains what AI is in plain terms, how it is used for and against people, and why trained humans must stay in charge.
 
@@ -47,7 +49,9 @@ Understanding that AI learns patterns from data, recognizing models as valuable 
 ## セキュリティの守り手のためのAIの基本 — 守ることにも、だますことにも使われる技術を、すべての守り手が理解しなければならない理由
 
 ### サマリー・ダイジェスト
-人工知能は今、詐欺とサイバー攻撃との戦いの両側にいます。FBIの2025年インターネット犯罪報告書は、1,008,597件の苦情と208億7700万ドルの報告された被害を記録し、2024年から26%増えました。そして初めて人工知能についての章を設け、22,364件のAIに関わる苦情と約8億9300万ドルの被害を数えました。日本では、警察庁が、2025年の特殊詐欺は27,832件、被害額は約1423億円で、前年のほぼ2倍、過去最悪だったと報告し、警察官をかたる「ニセ警察詐欺」だけで約1005億円にのぼりました。同時に、2026年の決済業界の研究は、組織の85%が、詐欺の仕分け、調査、取引の型の見分けにAIを使うことで成果を得ていると報告し、83%がAIによって誤った警報が減ったと言っていることを示しました。犯罪者が声をまね、もっともらしいメッセージを書くのに使うのと同じ技術が、銀行とセキュリティのチームが詐欺をその場で止めるのを助けています。
+人工知能は今、詐欺とサイバー攻撃との戦いの両側にいます。FBIの2025年インターネット犯罪報告書は、1,008,597件の苦情と208億7700万ドルの報告された被害を記録し、2024年から26%増えました。そして初めて人工知能についての章を設け、22,364件のAIに関わる苦情と約8億9300万ドルの被害を数えました。日本では、警察庁が、2025年の特殊詐欺は27,832件、被害額は約1423億円で、前年のほぼ2倍、過去最悪だったと報告し、警察官をかたる「ニセ警察詐欺」だけで約1005億円にのぼりました。
+
+同時に、2026年の決済業界の研究は、組織の85%が、詐欺の仕分け、調査、取引の型の見分けにAIを使うことで成果を得ていると報告し、83%がAIによって誤った警報が減ったと言っていることを示しました。犯罪者が声をまね、もっともらしいメッセージを書くのに使うのと同じ技術が、銀行とセキュリティのチームが詐欺をその場で止めるのを助けています。
 
 本論文は、ISC2の新しいAIセキュリティ認定に向けて勉強しながらまとめたもので、CISSPのドメイン1と7、そしてAIセキュリティのドメイン1（AIの基本とセキュリティの基礎）を、すべての守り手に必要な基本に適用します。AIとは何かをわかりやすく説明し、それが人のためにも人に対しても使われる様子を示し、訓練を受けた人が責任者であり続けなければならない理由を示します。
 

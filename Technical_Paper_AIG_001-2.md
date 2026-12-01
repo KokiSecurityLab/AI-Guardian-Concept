@@ -3,7 +3,9 @@
 ## How Machines Learn — Supervised, Unsupervised, and Reinforcement Learning Through the Eyes of a Fraud Defender
 
 ### Summary Digest
-Machine learning is the part of AI in which systems improve by learning from data rather than by following rules written line by line. Three main approaches matter to security. In supervised learning, a model learns from labeled examples, such as past transactions marked as fraud or not fraud. In unsupervised learning, a model finds structure in unlabeled data, which helps it spot unusual behavior no one has seen before. In reinforcement learning, a system learns by trying actions and receiving rewards or penalties. Fraud defense uses all three. Japan's 2025 special fraud statistics show why learning from new data matters: police impersonation scams doubled to 11,014 cases in one year, a shift that fixed rules written for older scams would have struggled to catch. Payment industry research in 2026 found that organizations using AI for fraud prevention for more than five years report saving about $4.3 million in lost revenue, almost double the average of $2.2 million.
+Machine learning is the part of AI in which systems improve by learning from data rather than by following rules written line by line. Three main approaches matter to security. In supervised learning, a model learns from labeled examples, such as past transactions marked as fraud or not fraud. In unsupervised learning, a model finds structure in unlabeled data, which helps it spot unusual behavior no one has seen before. In reinforcement learning, a system learns by trying actions and receiving rewards or penalties.
+
+Fraud defense uses all three. Japan's 2025 special fraud statistics show why learning from new data matters: police impersonation scams doubled to 11,014 cases in one year, a shift that fixed rules written for older scams would have struggled to catch. Payment industry research in 2026 found that organizations using AI for fraud prevention for more than five years report saving about $4.3 million in lost revenue, almost double the average of $2.2 million.
 
 This paper, prepared while studying for ISC2's new AI security certification, applies CISSP Domains 7 and 8 and AI security Domain 1 (topic 1.1, machine learning paradigms) to how machines learn. It explains the three learning approaches, the difference between training and use, and why people must guide what machines learn.
 
@@ -47,7 +49,9 @@ Understanding supervised, unsupervised, and reinforcement learning, separating t
 ## 機械はどう学ぶか — 詐欺の守り手の目で見る、教師あり学習、教師なし学習、強化学習
 
 ### サマリー・ダイジェスト
-機械学習とは、システムが一行ずつ書かれたルールに従うのではなく、データから学ぶことでよくなっていくAIの部分です。セキュリティにとって大切な、3つの主なやり方があります。教師あり学習では、モデルは、過去の取引に「詐欺」か「詐欺でない」かの印をつけたような、ラベルのついた例から学びます。教師なし学習では、モデルはラベルのないデータの中に構造を見つけ、これまで誰も見たことのない普段と違うふるまいに気づくのを助けます。強化学習では、システムは行動を試し、ほうびや罰を受けることで学びます。詐欺の守りは3つすべてを使います。日本の2025年の特殊詐欺の統計は、新しいデータから学ぶことがなぜ大切かを示しています。ニセ警察詐欺は1年で11,014件へと倍増し、古い詐欺のために書かれた決まったルールでは、とらえるのが難しかったであろう変化でした。2026年の決済業界の研究は、詐欺の防止にAIを5年を超えて使っている組織が、失われる売り上げで約430万ドルを節約したと報告しており、平均の220万ドルのほぼ2倍であることを示しました。
+機械学習とは、システムが一行ずつ書かれたルールに従うのではなく、データから学ぶことでよくなっていくAIの部分です。セキュリティにとって大切な、3つの主なやり方があります。教師あり学習では、モデルは、過去の取引に「詐欺」か「詐欺でない」かの印をつけたような、ラベルのついた例から学びます。教師なし学習では、モデルはラベルのないデータの中に構造を見つけ、これまで誰も見たことのない普段と違うふるまいに気づくのを助けます。強化学習では、システムは行動を試し、ほうびや罰を受けることで学びます。
+
+詐欺の守りは3つすべてを使います。日本の2025年の特殊詐欺の統計は、新しいデータから学ぶことがなぜ大切かを示しています。ニセ警察詐欺は1年で11,014件へと倍増し、古い詐欺のために書かれた決まったルールでは、とらえるのが難しかったであろう変化でした。2026年の決済業界の研究は、詐欺の防止にAIを5年を超えて使っている組織が、失われる売り上げで約430万ドルを節約したと報告しており、平均の220万ドルのほぼ2倍であることを示しました。
 
 本論文は、ISC2の新しいAIセキュリティ認定に向けて勉強しながらまとめたもので、CISSPのドメイン7と8、そしてAIセキュリティのドメイン1（項目1.1、機械学習のやり方）を、機械がどう学ぶかに適用します。3つの学び方、学習と利用の違いを説明し、機械が何を学ぶかを人が導かなければならない理由を示します。
 
