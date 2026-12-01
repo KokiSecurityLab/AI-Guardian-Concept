@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001-2
+# AI Guardian AIG-001-2
 
 ## How Machines Learn — Supervised, Unsupervised, and Reinforcement Learning Through the Eyes of a Fraud Defender
 
@@ -44,7 +44,7 @@ Machines learn through labels, hidden patterns, and rewards, and each approach h
 Understanding supervised, unsupervised, and reinforcement learning, separating training from inference, watching for overfitting and drift, protecting labels and training data from manipulation, testing new models before use, and relying on skilled analysts to guide learning together keep machine learning working for people rather than against them.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001-2
+# AIガーディアン AIG-001-2
 
 ## 機械はどう学ぶか — 詐欺の守り手の目で見る、教師あり学習、教師なし学習、強化学習
 

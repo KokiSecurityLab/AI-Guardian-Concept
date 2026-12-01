@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001-1
+# AI Guardian AIG-001-1
 
 ## Types of AI and the AI Ecosystem — Knowing Which Kind of AI You Are Protecting and Who Is Responsible for It
 
@@ -46,7 +46,7 @@ Knowing which type of AI is in use and who supplies each part of it is the start
 Distinguishing rule-based, predictive, and generative AI, recognizing that today's systems are narrow specialists, mapping data providers, model developers, suppliers, operators, and users, recording each system with a human owner, and building professionals who understand the AI landscape together create a clear foundation for AI security.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001-1
+# AIガーディアン AIG-001-1
 
 ## AIの種類とAIをとりまく仕組み — 守っているのがどんな種類のAIで、誰がそれに責任を持つのかを知る
 

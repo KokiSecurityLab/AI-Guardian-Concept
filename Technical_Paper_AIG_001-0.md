@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001
+# AI Guardian AIG-001
 
 ## AI Basics for Security Defenders — Why Every Defender Must Understand the Technology That Both Protects and Deceives
 
@@ -44,7 +44,7 @@ AI is now a tool for both protection and deception, and every security defender 
 Understanding that AI learns patterns from data, recognizing models as valuable assets, seeing how the same technology serves both guardians and criminals, building on existing security knowledge, keeping trained people in charge of decisions that affect lives and money, and growing a skilled workforce together prepare defenders to use AI to protect people.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001
+# AIガーディアン AIG-001
 
 ## セキュリティの守り手のためのAIの基本 — 守ることにも、だますことにも使われる技術を、すべての守り手が理解しなければならない理由
 

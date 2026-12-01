@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001-3
+# AI Guardian AIG-001-3
 
 ## Neural Networks and Deep Learning — How Layers of Simple Math Learn to Recognize Faces, Voices, and Fraud
 
@@ -44,7 +44,7 @@ Neural networks learn by adjusting weights across many layers, giving deep learn
 Understanding inputs, hidden layers, outputs, and weights, matching network types to images, sequences, and language, protecting weights as valuable assets, guarding against inputs crafted to fool networks, keeping human review for decisions that affect people, and building professionals who understand deep learning security together help defenders use this powerful technology responsibly.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001-3
+# AIガーディアン AIG-001-3
 
 ## ニューラルネットワークと深層学習 — 簡単な計算の層が、顔、声、詐欺を見分けることを学ぶしくみ
 

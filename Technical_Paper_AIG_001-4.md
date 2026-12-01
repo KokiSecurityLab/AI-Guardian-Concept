@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001-4
+# AI Guardian AIG-001-4
 
 ## The Hardware Behind AI — Processors, Accelerators, and Devices That Run AI and Why They Need Protection
 
@@ -46,7 +46,7 @@ AI depends on CPUs, GPUs, and specialized accelerators running in clouds, compan
 Understanding the roles of different processors, choosing where AI runs with security in mind, using on-device AI to protect people from scams quickly and privately, guarding against shared hardware, firmware, and supply chain risks, assigning accountable owners for where sensitive models run, and developing infrastructure security specialists together keep the foundation of AI trustworthy.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001-4
+# AIガーディアン AIG-001-4
 
 ## AIを動かすハードウェア — AIを動かす処理装置、加速装置、機器と、それらに守りが要る理由
 

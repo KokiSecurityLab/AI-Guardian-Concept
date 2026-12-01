@@ -1,4 +1,4 @@
-# Koki's Technical Paper — AI Guardian Series AIG-001-5
+# AI Guardian AIG-001-5
 
 ## AI on the Side of Defenders — How Guardian AI Helps Stop Fraud and Cyberattacks While People Stay in Charge
 
@@ -46,7 +46,7 @@ Guardian AI gives defenders the speed and scale needed to fight record levels of
 Using AI for real-time payment protection, scam filtering, and security operations support, understanding false positives, adaptive criminals, and new validation work, letting AI recommend while people decide, protecting guardian AI from attack, reinvesting AI's time savings in people, and growing skilled analysts together make AI a true guardian for the people it serves.
 
 ---
-# テクニカルペーパー AIガーディアン・シリーズ AIG-001-5
+# AIガーディアン AIG-001-5
 
 ## 守る側のAI — 人が責任者であり続けながら、守るAIが詐欺とサイバー攻撃を止めるのを助けるしくみ
 

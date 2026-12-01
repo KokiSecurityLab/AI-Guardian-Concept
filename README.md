@@ -23,7 +23,7 @@ This series is written while studying for ISC2's new AI security certification. 
 ### 4. Related Repositories
 The enterprise security foundations behind this series are documented in CySA Study Notes, and the same human-led approach to AI defense is applied to orbital infrastructure in the Space Cyber Defense Series.
 
-👉 [CySA Study Notes (CSN) — Koki's Technical Paper Series](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+👉 [CySA Study Notes (CSN) — From SOC Operations to CISSP Governance](https://github.com/KokiSecurityLab/CySA-Study-Notes)
 
 👉 [Space Cyber Defense Series (SCD) — Project "Astraeus Shield"](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
 
@@ -53,7 +53,7 @@ AIは今、詐欺とサイバー攻撃との戦いの両側にいます。犯罪
 ### 4. 関連リポジトリ
 本シリーズの土台となる企業向けセキュリティの基礎はCySA学習ノートに、人が主導するAIの防御を軌道上の基盤に広げたものは宇宙サイバー防衛シリーズにまとめています。
 
-👉 [CySA学習ノート（CSN） — Kokiの技術論文シリーズ](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+👉 [CySA学習ノート（CSN） — SOCの運用からCISSPの統治まで](https://github.com/KokiSecurityLab/CySA-Study-Notes)
 
 👉 [宇宙サイバー防衛シリーズ（SCD） — プロジェクト「アストライオス・シールド」](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
 
