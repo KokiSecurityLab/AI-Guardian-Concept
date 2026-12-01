@@ -1,6 +1,6 @@
-# AI-Guardian-Concept
+# AI Guardian Series (AIG) — Guardian AI Versus Criminal AI
 
-## Guardian AI Versus Criminal AI — Learning AI Security to Protect People From Fraud and Cyberattacks
+## Learning AI Security to Protect People From Fraud and Cyberattacks
 
 AI now sits on both sides of the fight against fraud and cyberattacks. Criminals use it to clone voices, fake videos, and write convincing scam messages, while banks, phone carriers, and security teams use it to stop fraud in real time. This repository is a study series written while preparing for ISC2's new AI security certification. Each paper contrasts **guardian AI**, which protects people, with **criminal AI**, which is misused to harm them, using real fraud and cyberattack trends from Japan and the United States.
 
@@ -41,9 +41,9 @@ Each set contains one main paper (`-0`) and five deep-dive papers (`-1` to `-5`)
 * [Space-Cyber-Police-Concept](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
 
 ---
-# AI-Guardian-Concept（日本語）
+# AIガーディアン・シリーズ（AIG） — 守るAIと犯罪のAI
 
-## 守るAIと犯罪のAI — 詐欺とサイバー攻撃から人を守るためにAIセキュリティを学ぶ
+## 詐欺とサイバー攻撃から人を守るためにAIセキュリティを学ぶ
 
 AIは今、詐欺とサイバー攻撃との戦いの両側にいます。犯罪者はAIを使って声をまね、動画を偽り、もっともらしい詐欺のメッセージを書き、一方で銀行、電話会社、セキュリティのチームは、AIを使ってその場で詐欺を止めています。このリポジトリは、ISC2の新しいAIセキュリティ認定に向けて勉強しながら書いている学習のシリーズです。それぞれの論文は、日本とアメリカで実際に起きている詐欺とサイバー攻撃の動きを材料に、人を守る**守るAI**と、人を傷つけるために悪用される**犯罪のAI**を比べます。
 
