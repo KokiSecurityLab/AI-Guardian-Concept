@@ -17,7 +17,7 @@ This series is written while studying for ISC2's new AI security certification. 
 ### 3. How the Series Is Numbered
 * **AIG-001, AIG-002, …**: Main papers of the AI Guardian Series.
 * **AIG-001-1 to AIG-001-5**: Deep-dive papers that expand each main paper.
-* **Three Levels**: Beginner (AIG-001 to AIG-010), Intermediate (AIG-011 to AIG-020), and Advanced (AIG-021 to AIG-030) each cover all six domains of the certification outline, so every topic returns at a deeper level.
+* **Three Levels**: Beginner (AIG-001 to AIG-010), Intermediate (AIG-011 to AIG-020), and Advanced (AIG-021 to AIG-030) each cover all six domains of the certification outline, so every topic returns at a deeper level. The domains follow the pilot exam outline that ISC2 published in October 2026, and the papers will be updated if the final outline changes.
 * Papers in CySA Study Notes use plain numbers such as #001, and papers in the Space Cyber Defense Series use the SCD prefix, so the AIG prefix always identifies a paper from this series. Every paper is written in English followed by Japanese.
 
 ### 4. Related Repositories
@@ -47,7 +47,7 @@ AIは今、詐欺とサイバー攻撃との戦いの両側にいます。犯罪
 ### 3. シリーズの番号の付け方
 * **AIG-001、AIG-002 …**: AIガーディアン・シリーズの本編です。
 * **AIG-001-1〜AIG-001-5**: 各本編を掘り下げる深掘りの論文です。
-* **3つのレベル**: 初級（AIG-001〜AIG-010）、中級（AIG-011〜AIG-020）、上級（AIG-021〜AIG-030）のどのレベルでも、認定の試験範囲の6つのドメインをすべて扱うため、それぞれのテーマがより深いレベルでもう一度出てきます。
+* **3つのレベル**: 初級（AIG-001〜AIG-010）、中級（AIG-011〜AIG-020）、上級（AIG-021〜AIG-030）のどのレベルでも、認定の試験範囲の6つのドメインをすべて扱うため、それぞれのテーマがより深いレベルでもう一度出てきます。ドメインは、ISC2が2026年10月に発表したパイロット試験の出題範囲に基づいており、正式な出題範囲が変わった場合は論文を更新します。
 * CySA学習ノートの論文は #001 のような番号だけを、宇宙サイバー防衛シリーズの論文は「SCD-」を使うため、AIGが付いていれば必ずこのシリーズの論文です。どの論文も、英語のあとに日本語が続きます。
 
 ### 4. 関連リポジトリ
