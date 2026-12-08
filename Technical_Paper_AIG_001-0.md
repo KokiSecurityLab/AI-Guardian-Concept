@@ -3,7 +3,9 @@
 ## AI Basics for Security Defenders — Why Every Defender Must Understand the Technology That Both Protects and Deceives
 
 ### Summary Digest
-Artificial intelligence now sits on both sides of the fight against fraud and cyberattacks. The FBI's 2025 Internet Crime Report recorded 1,008,597 complaints and $20.877 billion in reported losses, a 26% increase from 2024, and for the first time included a section on artificial intelligence, counting 22,364 AI-related complaints with about $893 million in losses. In Japan, the National Police Agency reported 27,832 cases of special fraud in 2025 with losses of about 142.3 billion yen, roughly double the previous year and the worst on record, while police impersonation scams alone accounted for about 100.5 billion yen.
+Artificial intelligence now sits on both sides of the fight against fraud and cyberattacks. The US FBI's 2025 Internet Crime Report recorded 1,008,597 complaints and $20.877 billion in reported losses, a 26% increase from 2024, and for the first time included a section on artificial intelligence, counting 22,364 AI-related complaints with about $893 million in losses.
+
+In Japan, the National Police Agency reported 27,832 cases of special fraud in 2025 with losses of about 142.3 billion yen, roughly double the previous year and the worst on record, while police impersonation scams alone accounted for about 100.5 billion yen.
 
 At the same time, payment industry research in 2026 found that 85% of organizations report returns from using AI for fraud triage, investigation, and transaction pattern recognition, and 83% say AI has reduced false positives. The same technology that criminals use to clone voices and write convincing messages is helping banks and security teams stop fraud in real time.
 
@@ -28,7 +30,7 @@ Guardian AI and Criminal AI:
 Building on What Defenders Already Know:
 
 * **CISSP Knowledge Transfers to AI**: Concepts such as least privilege, defense in depth, and input validation all apply to AI, for example input validation becomes defense against prompt injection, as introduced in AIG-004-1.
-* **AI Can Be Wrong or Attacked**: AI systems can make confident mistakes and can be attacked through poisoned data, manipulated inputs, or stolen models, as classified in NIST AI 100-2e2025.
+* **AI Can Be Wrong or Attacked, but Safeguards Are Improving**: AI systems can make confident mistakes and can be attacked through poisoned data, manipulated inputs, or stolen models, as classified in the US NIST AI 100-2e2025, although the UK AI Security Institute reported in December 2025 that finding a general way around the safety rules of newer models took its experts hours rather than minutes, while every model could still be broken.
 * **Proposed Guardian AI Rule**: AI may help detect fraud and attacks at a speed no team could match alone, but decisions that affect people's money, accounts, freedom, or safety are confirmed by trained human professionals, organizations do not reduce qualified security staff simply because they adopt AI, and they invest in training newcomers who will become tomorrow's defenders.
 
 ### 4. People Who Guard Against AI Misuse
@@ -41,7 +43,7 @@ A Growing Need for Skilled Defenders:
 ### 5. Conclusion
 AI is now a tool for both protection and deception, and every security defender needs a solid understanding of how it works.
 
-Understanding that AI learns patterns from data, recognizing models as valuable assets, seeing how the same technology serves both guardians and criminals, building on existing security knowledge, keeping trained people in charge of decisions that affect lives and money, and growing a skilled workforce together prepare defenders to use AI to protect people.
+The AI of the future should help people protect money, accounts, and safety while leaving the final decision to trained humans, and it must never become a reason to stop training the people who supervise it. Understanding that AI learns patterns from data, recognizing models as valuable assets, seeing how the same technology serves both guardians and criminals, building on existing security knowledge, and growing a skilled workforce prepare defenders for that future.
 
 ---
 # AIガーディアン AIG-001
@@ -49,7 +51,9 @@ Understanding that AI learns patterns from data, recognizing models as valuable 
 ## セキュリティの守り手のためのAIの基本 — 守ることにも、だますことにも使われる技術を、すべての守り手が理解しなければならない理由
 
 ### サマリー・ダイジェスト
-人工知能は今、詐欺とサイバー攻撃との戦いの両側にいます。FBIの2025年インターネット犯罪報告書は、1,008,597件の苦情と208億7700万ドルの報告された被害を記録し、2024年から26%増えました。そして初めて人工知能についての章を設け、22,364件のAIに関わる苦情と約8億9300万ドルの被害を数えました。日本では、警察庁が、2025年の特殊詐欺は27,832件、被害額は約1423億円で、前年のほぼ2倍、過去最悪だったと報告し、警察官をかたる「ニセ警察詐欺」だけで約1005億円にのぼりました。
+人工知能は今、詐欺とサイバー攻撃との戦いの両側にいます。アメリカのFBIの2025年インターネット犯罪報告書は、1,008,597件の苦情と208億7700万ドルの報告された被害を記録し、2024年から26%増えました。そして初めて人工知能についての章を設け、22,364件のAIに関わる苦情と約8億9300万ドルの被害を数えました。
+
+日本では、警察庁が、2025年の特殊詐欺は27,832件、被害額は約1423億円で、前年のほぼ2倍、過去最悪だったと報告し、警察官をかたる「ニセ警察詐欺」だけで約1005億円にのぼりました。
 
 同時に、2026年の決済業界の研究は、組織の85%が、詐欺の仕分け、調査、取引の型の見分けにAIを使うことで成果を得ていると報告し、83%がAIによって誤った警報が減ったと言っていることを示しました。犯罪者が声をまね、もっともらしいメッセージを書くのに使うのと同じ技術が、銀行とセキュリティのチームが詐欺をその場で止めるのを助けています。
 
@@ -74,7 +78,7 @@ Understanding that AI learns patterns from data, recognizing models as valuable 
 守り手がすでに知っていることの上に築く:
 
 * **CISSPの知識はAIに生かせる**: 最小権限、多層の防御、入力の確かめといった考え方はみなAIにあてはまります。たとえばAIG-004-1で紹介するように、入力の確かめは、プロンプト・インジェクションへの守りになります。
-* **AIは間違えることも、攻撃されることもある**: NIST AI 100-2e2025が分類するように、AIのシステムは自信をもって間違えることがあり、汚されたデータ、操作された入力、盗まれたモデルを通じて攻撃されることがあります。
+* **AIは間違えることも攻撃されることもあるが、守りは強くなっている**: アメリカ国立標準技術研究所のNIST AI 100-2e2025が分類するように、AIのシステムは自信をもって間違えることがあり、汚されたデータ、操作された入力、盗まれたモデルを通じて攻撃されることがあります。それでも、イギリスのAIセキュリティ研究所は2025年12月、新しいモデルの安全の決まりを広くすりぬける方法を専門家が見つけるのに、数分ではなく数時間かかるようになったと報告しました。ただし、どのモデルもまだ破ることができました。
 * **守るAIの規則（提案）**: AIは、どのチームもひとりでは追いつけない速さで詐欺と攻撃を見つけるのを助けてかまいません。しかし、人のお金、口座、自由、安全に影響する決定は、訓練を受けた人の専門家が確かめ、組織はAIを取り入れたというだけの理由で有資格のセキュリティの人を減らさず、明日の守り手になる新しく来た人の育成に投資します。
 
 ### 4. AIの悪用から守る人々
@@ -87,4 +91,4 @@ Understanding that AI learns patterns from data, recognizing models as valuable 
 ### 5. 結論
 AIは今、守ることにもだますことにも使われる道具であり、すべてのセキュリティの守り手は、それがどう働くかをしっかり理解する必要があります。
 
-AIがデータから型を学ぶことを理解し、モデルを価値のある資産と認め、同じ技術が守り手と犯罪者の両方に仕える様子を見て、今あるセキュリティの知識の上に築き、命とお金に影響する決定を訓練を受けた人に任せ、熟練した働き手を育てることで、守り手はAIを使って人を守る準備ができます。
+未来のAIは、人のお金、口座、安全を守る助けになりながら、最後の決定は訓練を受けた人にまかせるものであるべきです。AIを見守る人を育てるのをやめる理由になってはなりません。AIがデータから型を学ぶことを理解し、モデルを価値のある資産と認め、同じ技術が守り手と犯罪者の両方に仕える様子を見て、今あるセキュリティの知識の上に築き、熟練した働き手を育てることが、守り手をその未来へ備えさせます。

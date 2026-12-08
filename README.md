@@ -62,9 +62,15 @@ AIは今、詐欺とサイバー攻撃との戦いの両側にいます。犯罪
 
 | No | Project / Theme | Focus Area |
 | :--- | :--- | :--- |
-| AIG-001 | AI Basics for Security Defenders | Why Every Defender Must Understand the Technology That Both Protects and Deceives |
-| AIG-001-1 | Types of AI and the AI Ecosystem | Knowing Which Kind of AI You Are Protecting and Who Is Responsible for It |
-| AIG-001-2 | How Machines Learn | Supervised, Unsupervised, and Reinforcement Learning Through the Eyes of a Fraud Defender |
-| AIG-001-3 | Neural Networks and Deep Learning | How Layers of Simple Math Learn to Recognize Faces, Voices, and Fraud |
-| AIG-001-4 | The Hardware Behind AI | Processors, Accelerators, and Devices That Run AI and Why They Need Protection |
-| AIG-001-5 | AI on the Side of Defenders | How Guardian AI Helps Stop Fraud and Cyberattacks While People Stay in Charge |
+| AIG-001 | AI Basics for Security Defenders | Technology That Both Protects and Deceives |
+| AIG-001-1 | Types of AI and the AI Ecosystem | Knowing Which AI and Who Is Responsible |
+| AIG-001-2 | How Machines Learn | Learning Through the Eyes of a Fraud Defender |
+| AIG-001-3 | Neural Networks and Deep Learning | Learn to Recognize Faces, Voices, and Fraud |
+| AIG-001-4 | The Hardware Behind AI | Processors, Accelerators, and Devices |
+| AIG-001-5 | AI on the Side of Defenders | Stop Fraud While People Stay in Charge |
+| AIG-002 | Generative AI and AI Agents | From Systems That Write to Systems That Act |
+| AIG-002-1 | Tokens, Embeddings, and Language Models | How Machines Turn Words Into Numbers |
+| AIG-002-2 | Prompts and Prompt Engineering | Protecting Instructions From Manipulation |
+| AIG-002-3 | Retrieval-Augmented Generation and Vector Databases | Connecting AI to Trusted Knowledge |
+| AIG-002-4 | Fine-Tuning and Model Customization | New Skills While Protecting Integrity |
+| AIG-002-5 | AI Agents That Use Tools | Permissions, Logs, and People in Control |

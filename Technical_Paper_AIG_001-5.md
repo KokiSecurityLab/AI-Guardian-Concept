@@ -30,7 +30,7 @@ Limits Defenders Must Understand:
 Guardian AI Works for People:
 
 * **AI Recommends, People Decide**: AI should present evidence and confidence levels so analysts can understand why something was flagged and make informed decisions.
-* **Guardian AI Can Be Attacked Too**: Criminals may try to poison fraud models, evade detection, or manipulate AI assistants used by defenders, consistent with NIST AI 100-2e2025.
+* **Guardian AI Can Be Attacked Too, and Defenses Are Improving**: Criminals may try to poison fraud models, evade detection, or manipulate AI assistants used by defenders, consistent with the US NIST AI 100-2e2025, but a 2026 review found that the best system designs cut successful hidden-instruction attacks on AI assistants from 61.9 percent to as low as 1.6 percent, although every design still left openings.
 * **Proposed Guardian AI Operations Rule**: AI may automatically hold suspicious transactions, warn users, and prioritize alerts, but closing accounts, reporting people to law enforcement, and releasing or permanently blocking funds are decided by trained human analysts, and the time saved by AI is reinvested in investigation and customer protection rather than in cutting qualified staff.
 
 ### 4. People Who Work With Guardian AI
@@ -43,7 +43,7 @@ Defenders and AI as a Team:
 ### 5. Conclusion
 Guardian AI gives defenders the speed and scale needed to fight record levels of fraud and cyberattacks, but it works best as a teammate under human leadership.
 
-Using AI for real-time payment protection, scam filtering, and security operations support, understanding false positives, adaptive criminals, and new validation work, letting AI recommend while people decide, protecting guardian AI from attack, reinvesting AI's time savings in people, and growing skilled analysts together make AI a true guardian for the people it serves.
+The guardian AI of the future should stop fraud faster than criminals can adapt while always showing its evidence and leaving decisions about people to trained analysts, and it must never become a reason to cut the people who protect customers. Using AI for real-time protection, understanding its limits, letting AI recommend while people decide, protecting guardian AI from attack, and growing skilled analysts make AI a true guardian for the people it serves.
 
 ---
 # AIガーディアン AIG-001-5
@@ -78,7 +78,7 @@ AIは犯罪者のための武器であるだけでなく、守り手が持つも
 守るAIは人のために働く:
 
 * **AIが勧め、人が決める**: AIは、分析者が、なぜ何かが知らされたかを理解し、よく考えた決定を下せるよう、証拠と確かさの度合いを示すべきです。
-* **守るAIも攻撃されることがある**: 犯罪者は、詐欺のモデルを汚したり、検知を逃れたり、守り手が使うAIのアシスタントを操作したりしようとするかもしれません。これはNIST AI 100-2e2025と同じ趣旨です。
+* **守るAIも攻撃されることがあるが、守りは強くなっている**: 犯罪者は、詐欺のモデルを汚したり、検知を逃れたり、守り手が使うAIのアシスタントを操作したりしようとするかもしれません。これはアメリカ国立標準技術研究所のNIST AI 100-2e2025と同じ趣旨です。それでも、2026年の研究のまとめでは、もっともよいシステムの設計が、AIのアシスタントへのかくれた指示による攻撃の成功率を、61.9％から1.6％まで下げました。ただし、どの設計にもまだすきまが残りました。
 * **守るAIの運用の規則（提案）**: AIは、疑わしい取引を自動で止め、利用者に警告し、警報に優先順位をつけてかまいません。しかし、口座を閉じること、人を警察に届けること、お金を解き放つか永久に止めるかは、訓練を受けた人の分析者が決め、AIが節約した時間は、有資格の人を減らすことではなく、調査と客の保護に投資し直されます。
 
 ### 4. 守るAIと一緒に働く人々
@@ -91,4 +91,4 @@ AIは犯罪者のための武器であるだけでなく、守り手が持つも
 ### 5. 結論
 守るAIは、過去最悪の水準の詐欺とサイバー攻撃と戦うのに要る速さと規模を守り手に与えますが、人のリーダーシップの下での仲間として、いちばんよく働きます。
 
-その場での支払いの保護、詐欺のふるい分け、セキュリティの運用の支えにAIを使い、誤った警報、合わせてくる犯罪者、新しい検証の仕事を理解し、AIに勧めさせながら人が決め、守るAIを攻撃から守り、AIの節約した時間を人に投資し直し、熟練した分析者を育てることで、AIは、それが仕える人々にとって本当の守り手になります。
+未来の守るAIは、犯罪者が手口を変えるより速く詐欺を止めながら、いつも証拠を示し、人についての決定は訓練を受けた分析者にまかせるものであるべきです。客を守る人を減らす理由になってはなりません。その場での保護にAIを使い、その限界を理解し、AIに勧めさせながら人が決め、守るAIを攻撃から守り、熟練した分析者を育てることで、AIは、それが仕える人々にとって本当の守り手になります。

@@ -29,8 +29,8 @@ Cloud, On-Premises, and On-Device:
 ### 3. Hardware Security Risks for AI
 Protecting the Physical Foundation:
 
-* **Shared Hardware Can Leak Data**: When many customers share the same processors, weaknesses in isolation or side channels could expose data or model information, which is why confidential computing protects data while it is being processed.
-* **Firmware and Supply Chain Threats**: Compromised firmware or counterfeit components could undermine every model that runs on the hardware, consistent with supply chain concerns in NIST AI 100-2e2025.
+* **Shared Hardware Can Leak Data**: When many customers share the same processors, weaknesses in isolation or side channels could expose data or model information, which is why confidential computing protects data while it is being processed, and protection is being upgraded quickly: in December 2026, after AI developers responsibly reported weaknesses that unreleased models had found in some current cryptography, the US National Security Agency urged a faster move to post-quantum cryptography, a change that will take years.
+* **Firmware and Supply Chain Threats**: Compromised firmware or counterfeit components could undermine every model that runs on the hardware, consistent with supply chain concerns in the US NIST AI 100-2e2025.
 * **Proposed AI Hardware Protection Rule**: Organizations may use cloud, on-premises, and on-device AI hardware, but they document where each model and dataset runs, require physical security, verified firmware, and workload isolation for systems handling sensitive data, and assign accountable people to approve where high-value models and data may be processed.
 
 ### 4. People Who Secure AI Infrastructure
@@ -43,7 +43,7 @@ Hardware Knowledge Is a Security Strength:
 ### 5. Conclusion
 AI depends on CPUs, GPUs, and specialized accelerators running in clouds, company servers, and personal devices, and each location needs protection.
 
-Understanding the roles of different processors, choosing where AI runs with security in mind, using on-device AI to protect people from scams quickly and privately, guarding against shared hardware, firmware, and supply chain risks, assigning accountable owners for where sensitive models run, and developing infrastructure security specialists together keep the foundation of AI trustworthy.
+The AI hardware of the future should protect data even while it is being processed and be ready to switch to stronger cryptography quickly, and it must never become a hidden weak point beneath otherwise careful AI. Understanding different processors, choosing where AI runs with security in mind, using on-device AI to protect people privately, guarding against hardware and supply chain risks, and developing infrastructure security specialists keep the foundation of AI trustworthy.
 
 ---
 # AIガーディアン AIG-001-4
@@ -77,8 +77,8 @@ AIは物理的なハードウェアの上で動き、そのハードウェアは
 ### 3. AIのためのハードウェアのセキュリティのリスク
 物理的な土台を守る:
 
-* **共有のハードウェアはデータを漏らすことがある**: 多くの顧客が同じ処理装置を共有するとき、分離の弱さやサイドチャネルがデータやモデルの情報をさらすことがあり、そのため、処理されている最中のデータを守るコンフィデンシャル・コンピューティングがあります。
-* **ファームウェアと供給網の脅威**: 侵害されたファームウェアや偽の部品は、そのハードウェアの上で動くすべてのモデルを損なうことがあります。これはNIST AI 100-2e2025の供給網の心配と同じ趣旨です。
+* **共有のハードウェアはデータを漏らすことがある**: 多くの顧客が同じ処理装置を共有するとき、分離の弱さやサイドチャネルがデータやモデルの情報をさらすことがあり、そのため、処理されている最中のデータを守るコンフィデンシャル・コンピューティングがあります。守りはすばやく新しくなっています。2026年12月、まだ公開していないAIが今の暗号の一部に弱点を見つけたことをAIの開発者が責任をもって報告したあと、アメリカの国家安全保障局は、耐量子計算機暗号への移行を急ぐよう求めました。ただし、この移行には何年もかかります。
+* **ファームウェアと供給網の脅威**: 侵害されたファームウェアや偽の部品は、そのハードウェアの上で動くすべてのモデルを損なうことがあります。これはアメリカ国立標準技術研究所のNIST AI 100-2e2025の供給網の心配と同じ趣旨です。
 * **AIのハードウェアの保護の規則（提案）**: 組織は、クラウド、自社の設備、機器の上のAIのハードウェアを使ってかまいません。しかし、それぞれのモデルとデータの集まりがどこで動くかを記録し、機密のデータを扱うシステムには、物理的なセキュリティ、確かめられたファームウェア、処理の分離を求め、価値の高いモデルとデータをどこで処理してよいかを承認する説明責任のある人を割り当てます。
 
 ### 4. AIの基盤を守る人々
@@ -91,4 +91,4 @@ AIは物理的なハードウェアの上で動き、そのハードウェアは
 ### 5. 結論
 AIは、クラウド、会社のサーバー、個人の機器の中で動くCPU、GPU、専用の加速装置にかかっており、それぞれの場所に守りが要ります。
 
-違う処理装置の役割を理解し、セキュリティを考えてAIが動く場所を選び、機器の上のAIを使って人を詐欺からすばやく、プライバシーを守りながら守り、共有のハードウェア、ファームウェア、供給網のリスクから守り、機密のモデルが動く場所に説明責任のある受け持ち手を割り当て、基盤のセキュリティの専門家を育てることで、AIの土台は信頼できるものに保たれます。
+未来のAIのハードウェアは、処理している最中もデータを守り、より強い暗号へすばやく切りかえられるものであるべきです。ほかはていねいに守られたAIの足もとで、かくれた弱点になってはなりません。違う処理装置の役割を理解し、セキュリティを考えてAIが動く場所を選び、機器の上のAIでプライバシーを守りながら人を守り、ハードウェアと供給網のリスクから守り、基盤のセキュリティの専門家を育てることで、AIの土台は信頼できるものに保たれます。
